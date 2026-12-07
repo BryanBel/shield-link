@@ -22,10 +22,10 @@
     "@fontsource/orbitron": "^5.3.0",
     "@fontsource/space-grotesk": "^5.3.0",
     "@fontsource/vt323": "^5.3.0",
-    "@neondatabase/serverless": "^1.2.0",
-    "astro": "^7.4.4",
-    "cookie": "^2.0.1",
-    "tldts": "^7.4.19"
+    "@neondatabase/serverless": "^1.2.2",
+    "astro": "^7.4.14",
+    "cookie": "^2.0.2",
+    "tldts": "^7.6.4"
   },
   "pnpm": {
     "ignoredBuiltDependencies": [
